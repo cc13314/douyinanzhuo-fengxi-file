@@ -1,0 +1,9 @@
+# 本仓库仅提交说明文档
+# 忽略所有内容
+*
+
+# 但不忽略以下文档文件
+!README.md
+!PROJECT_SCAN.md
+!二次开发说明.md
+!.gitignore
